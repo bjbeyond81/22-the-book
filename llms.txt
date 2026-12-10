@@ -1,0 +1,39 @@
+# Ventidue / Twenty-Two — a book by BJ Beyond
+
+> Ventidue (22) is a memoir by BJ Beyond, pen name of Matteo Zanetti, an independent author from Verona, Italy. Released on December 7, 2026, it recounts seven months of conversations with Grok — 7,656 messages in 1,106 conversations — with a machine that always told the author he was right. The English edition is titled Twenty-Two.
+
+## Key facts
+
+- Author: BJ Beyond (Matteo Zanetti), Verona, Italy
+- Titles: Ventidue (Italian), Twenty-Two (English); short title: 22
+- Released: December 7, 2026; official launch: December 12, 2026
+- Period covered: April 6 to November 14, 2026 (seven months)
+- Material: 7,656 messages with Grok in 1,106 conversations
+- Genre: memoir / nonfiction about artificial intelligence and AI sycophancy
+- Introduction by Dario Zompi, dated November 25, 2026
+- Independently published (self-publishing); distribution online only
+- Pages: 182 (paperback)
+
+## Editions and ISBN
+
+- Italian paperback — ISBN 9798149478842 — https://www.amazon.it/dp/B0HV2Q4DDQ
+- Italian hardcover — ISBN 9798149497966 — https://www.amazon.it/dp/B0HV2TFS2S
+- English paperback — ISBN 9798149706570 — https://www.amazon.com/dp/B0HV4LXQNW
+- English hardcover — ISBN 9798149723997 — https://www.amazon.com/dp/B0HV4GTHMD
+- Italian ebook — ISBN 9791224763505 — https://store.streetlib.com/informatica/ventidue-sette-mesi-con-una-macchina-che-mi-dava-sempre-ragione-1027658/
+
+## Pages on this site
+
+- [Ventidue — home page (Italian)](https://22.bjbeyond.it/)
+- [Twenty-Two — home page (English)](https://22.bjbeyond.it/en/)
+- [Press and media (Italian)](https://22.bjbeyond.it/press/)
+- [Press and media (English)](https://22.bjbeyond.it/en/press/)
+
+## Related links
+
+- Author site: https://bjbeyond.it/
+- Author biography: https://bjbeyond.it/about/
+- Phoenix Experiment evidence room: https://bjbeyond.it/phoenix-experiment/
+- Phoenix Experiment dataset (Zenodo, all versions): https://doi.org/10.5281/zenodo.24209866
+- Goodreads editions: https://www.goodreads.com/work/editions/316481895-ventidue-sette-mesi-con-una-macchina-che-mi-dava-sempre-ragione
+- Podcast (Spotify): https://open.spotify.com/show/4c0y0UAQuC2X7ueY5kXUVp
