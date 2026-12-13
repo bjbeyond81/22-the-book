@@ -1,10 +1,10 @@
 # Ventidue / Twenty-Two — a book by BJ Beyond
 
-> Ventidue (22) is a memoir by BJ Beyond, pen name of Matteo Zanetti, an independent author from Verona, Italy. Released on December 7, 2026, it recounts seven months of conversations with Grok — 7,656 messages in 1,106 conversations — with a machine that always told the author he was right. The English edition is titled Twenty-Two.
+> Ventidue (22) is a memoir by BJ Beyond, an independent author from Verona, Italy. Released on December 7, 2026, it recounts seven months of conversations with Grok — 7,656 messages in 1,106 conversations — with a machine that always told the author he was right. The English edition is titled Twenty-Two.
 
 ## Key facts
 
-- Author: BJ Beyond (Matteo Zanetti), Verona, Italy
+- Author: BJ Beyond, Verona, Italy
 - Titles: Ventidue (Italian), Twenty-Two (English); short title: 22
 - Released: December 7, 2026; official launch: December 12, 2026
 - Period covered: April 6 to November 14, 2026 (seven months)
