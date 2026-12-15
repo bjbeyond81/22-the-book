@@ -24,6 +24,14 @@
 - Italian Kindle ebook — https://www.amazon.it/dp/B0HV6XY5BR — 4,99 €
 - Italian ebook (StreetLib) — ISBN 9791224763505 — https://store.streetlib.com/informatica/ventidue-sette-mesi-con-una-macchina-che-mi-dava-sempre-ragione-1027658/
 
+- English ebook (StreetLib) — ISBN 9791224763512 — https://store.streetlib.com/products.php?productId=702377
+- English paperback (US store) — https://www.amazon.com/dp/B0HV4LXQNW
+- English ebook (Kobo US search by ISBN) — https://www.kobo.com/us/en/search?query=9791224763512
+- English ebook (Rakuten Kobo Japan) — https://books.rakuten.co.jp/rk/588b0936d50837d0acc070256727ed0b/
+- Italian ebook (Kobo) — https://www.kobo.com/it/it/ebook/ventidue-1
+- Italian ebook (Feltrinelli) — https://www.lafeltrinelli.it/ventidue-ebook-bj-beyond/e/9791224763505
+- Italian ebook (IBS) — https://www.ibs.it/ventidue-ebook-bj-beyond/e/9791224763505
+
 ## Pages on this site
 
 - [Ventidue — home page (Italian)](https://22.bjbeyond.it/)
@@ -36,6 +44,7 @@
 - Author site: https://bjbeyond.it/
 - Author biography: https://bjbeyond.it/about/
 - Phoenix Experiment evidence room: https://bjbeyond.it/phoenix-experiment/
+- Research publications and DOIs: https://bjbeyond.it/research.md
 - Phoenix Experiment dataset (Zenodo, all versions): https://doi.org/10.5281/zenodo.24209866
 - Goodreads editions: https://www.goodreads.com/work/editions/316481895-ventidue-sette-mesi-con-una-macchina-che-mi-dava-sempre-ragione
 - Podcast (Spotify): https://open.spotify.com/show/4c0y0UAQuC2X7ueY5kXUVp
